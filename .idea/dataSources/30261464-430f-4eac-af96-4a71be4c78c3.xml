@@ -3,17 +3,9 @@
   <database-model serializer="dbm" dbms="POSTGRES" family-id="POSTGRES" format-version="4.53">
     <root id="1">
       <DateStyle>dmy</DateStyle>
-      <Grants>1||-9223372036854775808|c|G
-1||10|c|G
-1||10|C|G
-1||10|T|G
-4||-9223372036854775808|c|G
-4||10|c|G
-4||10|C|G
-4||10|T|G</Grants>
-      <IntrospectionStateNumber>1810</IntrospectionStateNumber>
+      <IntrospectionStateNumber>1863</IntrospectionStateNumber>
       <ServerVersion>17.2</ServerVersion>
-      <StartupTime>1745944590</StartupTime>
+      <StartupTime>1747147547</StartupTime>
       <TimeZones>true ACDT
 true ACSST
 false ACST
@@ -808,7 +800,7 @@ false Zulu
 14620||10|C|G
 14620||-9223372036854775808|U|G
 14620||10|U|G</Grants>
-      <IntrospectionStateNumber>1810</IntrospectionStateNumber>
+      <IntrospectionStateNumber>1863</IntrospectionStateNumber>
       <ObjectId>16388</ObjectId>
       <OwnerName>postgres</OwnerName>
     </database>
@@ -4239,8 +4231,8 @@ false Zulu
     <schema id="266" parent="2" name="public">
       <Comment>standard public schema</Comment>
       <Current>1</Current>
-      <IntrospectionStateNumber>1810</IntrospectionStateNumber>
-      <LastIntrospectionLocalTimestamp>2025-04-29.18:48:16</LastIntrospectionLocalTimestamp>
+      <IntrospectionStateNumber>1863</IntrospectionStateNumber>
+      <LastIntrospectionLocalTimestamp>2025-05-13.18:05:14</LastIntrospectionLocalTimestamp>
       <ObjectId>2200</ObjectId>
       <StateNumber>532</StateNumber>
       <OwnerName>pg_database_owner</OwnerName>
@@ -4262,123 +4254,206 @@ PARTICIPANT</Labels>
       <StoredType>bigint|0s</StoredType>
       <OwnerName>postgres</OwnerName>
     </sequence>
-    <table id="269" parent="266" name="catch_image_mappings">
+    <table id="269" parent="266" name="addresses_one_to_one">
+      <ObjectId>24833</ObjectId>
+      <StateNumber>1861</StateNumber>
+      <AccessMethodId>2</AccessMethodId>
+      <OwnerName>postgres</OwnerName>
+    </table>
+    <table id="270" parent="266" name="catch_image_mappings">
       <ObjectId>24826</ObjectId>
       <StateNumber>1792</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <table id="270" parent="266" name="catch_images">
+    <table id="271" parent="266" name="catch_images">
       <ObjectId>24804</ObjectId>
       <StateNumber>1689</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <table id="271" parent="266" name="catches">
+    <table id="272" parent="266" name="catch_many_to_one">
+      <ObjectId>24840</ObjectId>
+      <StateNumber>1858</StateNumber>
+      <AccessMethodId>2</AccessMethodId>
+      <OwnerName>postgres</OwnerName>
+    </table>
+    <table id="273" parent="266" name="catches">
       <ObjectId>16512</ObjectId>
       <StateNumber>1008</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <table id="272" parent="266" name="catchjoined">
+    <table id="274" parent="266" name="catchjoined">
       <ObjectId>24752</ObjectId>
       <StateNumber>1589</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <table id="273" parent="266" name="catchperclass">
+    <table id="275" parent="266" name="catchperclass">
       <ObjectId>24783</ObjectId>
       <StateNumber>1599</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <table id="274" parent="266" name="competition_images">
+    <table id="276" parent="266" name="competition_images">
       <ObjectId>24814</ObjectId>
       <StateNumber>1737</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <table id="275" parent="266" name="competitions">
+    <table id="277" parent="266" name="competition_one_to_many">
+      <ObjectId>24847</ObjectId>
+      <StateNumber>1858</StateNumber>
+      <AccessMethodId>2</AccessMethodId>
+      <OwnerName>postgres</OwnerName>
+    </table>
+    <table id="278" parent="266" name="competitions">
       <ObjectId>16449</ObjectId>
       <StateNumber>864</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <table id="276" parent="266" name="competitionsingletable">
+    <table id="279" parent="266" name="competitions_many_to_many">
+      <ObjectId>24852</ObjectId>
+      <StateNumber>1859</StateNumber>
+      <AccessMethodId>2</AccessMethodId>
+      <OwnerName>postgres</OwnerName>
+    </table>
+    <table id="280" parent="266" name="competitionsingletable">
       <ObjectId>24745</ObjectId>
       <StateNumber>1737</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <table id="277" parent="266" name="daycatch">
+    <table id="281" parent="266" name="daycatch">
       <ObjectId>24790</ObjectId>
       <StateNumber>1600</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <table id="278" parent="266" name="feedercatch">
+    <table id="282" parent="266" name="feedercatch">
       <ObjectId>24759</ObjectId>
       <StateNumber>1589</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <table id="279" parent="266" name="nightcatch">
+    <table id="283" parent="266" name="nightcatch">
       <ObjectId>24797</ObjectId>
       <StateNumber>1601</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <table id="280" parent="266" name="organizer">
+    <table id="284" parent="266" name="organizer">
       <ObjectId>24731</ObjectId>
       <StateNumber>1541</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <table id="281" parent="266" name="participant">
+    <table id="285" parent="266" name="participant">
       <ObjectId>24738</ObjectId>
       <StateNumber>1542</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <table id="282" parent="266" name="spinningcatch">
+    <table id="286" parent="266" name="spinningcatch">
       <ObjectId>24766</ObjectId>
       <StateNumber>1590</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <table id="283" parent="266" name="test_entity">
+    <table id="287" parent="266" name="test_entity">
       <ObjectId>24724</ObjectId>
       <StateNumber>1524</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <table id="284" parent="266" name="users">
+    <table id="288" parent="266" name="user_competition">
+      <ObjectId>24857</ObjectId>
+      <StateNumber>1859</StateNumber>
+      <AccessMethodId>2</AccessMethodId>
+      <OwnerName>postgres</OwnerName>
+    </table>
+    <table id="289" parent="266" name="users">
       <ObjectId>16476</ObjectId>
       <StateNumber>867</StateNumber>
       <AccessMethodId>2</AccessMethodId>
       <OwnerName>postgres</OwnerName>
     </table>
-    <column id="285" parent="269" name="catch_id">
+    <table id="290" parent="266" name="users_many_to_many">
+      <ObjectId>24862</ObjectId>
+      <StateNumber>1860</StateNumber>
+      <AccessMethodId>2</AccessMethodId>
+      <OwnerName>postgres</OwnerName>
+    </table>
+    <table id="291" parent="266" name="users_one_to_one">
+      <ObjectId>24870</ObjectId>
+      <StateNumber>1861</StateNumber>
+      <AccessMethodId>2</AccessMethodId>
+      <OwnerName>postgres</OwnerName>
+    </table>
+    <column id="292" parent="269" name="id">
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StateNumber>1849</StateNumber>
+      <StoredType>uuid|0s</StoredType>
+      <TypeId>2950</TypeId>
+    </column>
+    <column id="293" parent="269" name="city">
+      <Position>2</Position>
+      <StateNumber>1849</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="294" parent="269" name="postalcode">
+      <Position>3</Position>
+      <StateNumber>1849</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="295" parent="269" name="street">
+      <Position>4</Position>
+      <StateNumber>1849</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <index id="296" parent="269" name="addresses_one_to_one_pkey">
+      <ColNames>id</ColNames>
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>24838</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>1849</StateNumber>
+      <Unique>1</Unique>
+      <AccessMethodId>403</AccessMethodId>
+    </index>
+    <key id="297" parent="269" name="addresses_one_to_one_pkey">
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>24839</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>1849</StateNumber>
+      <UnderlyingIndexId>24838</UnderlyingIndexId>
+    </key>
+    <column id="298" parent="270" name="catch_id">
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StateNumber>1792</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="286" parent="269" name="image_description">
+    <column id="299" parent="270" name="image_description">
       <Position>2</Position>
       <StateNumber>1792</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="287" parent="269" name="filename">
+    <column id="300" parent="270" name="filename">
       <NotNull>1</NotNull>
       <Position>3</Position>
       <StateNumber>1792</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <index id="288" parent="269" name="catch_image_mappings_pkey">
+    <index id="301" parent="270" name="catch_image_mappings_pkey">
       <ColNames>catch_id
 filename</ColNames>
       <NameSurrogate>1</NameSurrogate>
@@ -4394,90 +4469,153 @@ default</CollationNames>
       <CollationParentNames>pg_catalog
 pg_catalog</CollationParentNames>
     </index>
-    <key id="289" parent="269" name="catch_image_mappings_pkey">
+    <key id="302" parent="270" name="catch_image_mappings_pkey">
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24832</ObjectId>
       <Primary>1</Primary>
       <StateNumber>1792</StateNumber>
       <UnderlyingIndexId>24831</UnderlyingIndexId>
     </key>
-    <column id="290" parent="270" name="catch_id">
+    <column id="303" parent="271" name="catch_id">
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StateNumber>1688</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="291" parent="270" name="filename">
+    <column id="304" parent="271" name="filename">
       <Position>2</Position>
       <StateNumber>1688</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <foreign-key id="292" parent="270" name="fk68d560a81h4bnwfp54hkxyuvr">
+    <foreign-key id="305" parent="271" name="fk68d560a81h4bnwfp54hkxyuvr">
       <ColNames>catch_id</ColNames>
       <ObjectId>24809</ObjectId>
       <StateNumber>1689</StateNumber>
       <RefKeyColPositions>1</RefKeyColPositions>
       <RefTableId>24752</RefTableId>
     </foreign-key>
-    <column id="293" parent="271" name="id">
+    <column id="306" parent="272" name="id">
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StateNumber>1850</StateNumber>
+      <StoredType>uuid|0s</StoredType>
+      <TypeId>2950</TypeId>
+    </column>
+    <column id="307" parent="272" name="fishtype">
+      <Position>2</Position>
+      <StateNumber>1850</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="308" parent="272" name="points">
+      <NotNull>1</NotNull>
+      <Position>3</Position>
+      <StateNumber>1850</StateNumber>
+      <StoredType>double precision|0s</StoredType>
+      <TypeId>701</TypeId>
+    </column>
+    <column id="309" parent="272" name="userid">
+      <Position>4</Position>
+      <StateNumber>1850</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="310" parent="272" name="weight">
+      <NotNull>1</NotNull>
+      <Position>5</Position>
+      <StateNumber>1850</StateNumber>
+      <StoredType>double precision|0s</StoredType>
+      <TypeId>701</TypeId>
+    </column>
+    <column id="311" parent="272" name="competition_id">
+      <NotNull>1</NotNull>
+      <Position>6</Position>
+      <StateNumber>1850</StateNumber>
+      <StoredType>uuid|0s</StoredType>
+      <TypeId>2950</TypeId>
+    </column>
+    <foreign-key id="312" parent="272" name="fk7hn1bs6k7vaxx98uq56gv73sn">
+      <ColNames>competition_id</ColNames>
+      <ObjectId>24880</ObjectId>
+      <StateNumber>1858</StateNumber>
+      <RefKeyColPositions>1</RefKeyColPositions>
+      <RefTableId>24847</RefTableId>
+    </foreign-key>
+    <index id="313" parent="272" name="catch_many_to_one_pkey">
+      <ColNames>id</ColNames>
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>24845</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>1850</StateNumber>
+      <Unique>1</Unique>
+      <AccessMethodId>403</AccessMethodId>
+    </index>
+    <key id="314" parent="272" name="catch_many_to_one_pkey">
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>24846</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>1850</StateNumber>
+      <UnderlyingIndexId>24845</UnderlyingIndexId>
+    </key>
+    <column id="315" parent="273" name="id">
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StateNumber>1008</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="294" parent="271" name="fish_type">
+    <column id="316" parent="273" name="fish_type">
       <NotNull>1</NotNull>
       <Position>2</Position>
       <StateNumber>1008</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="295" parent="271" name="weight">
+    <column id="317" parent="273" name="weight">
       <NotNull>1</NotNull>
       <Position>3</Position>
       <StateNumber>1008</StateNumber>
       <StoredType>double precision|0s</StoredType>
       <TypeId>701</TypeId>
     </column>
-    <column id="296" parent="271" name="points">
+    <column id="318" parent="273" name="points">
       <NotNull>1</NotNull>
       <Position>4</Position>
       <StateNumber>1008</StateNumber>
       <StoredType>double precision|0s</StoredType>
       <TypeId>701</TypeId>
     </column>
-    <column id="297" parent="271" name="user_id">
+    <column id="319" parent="273" name="user_id">
       <NotNull>1</NotNull>
       <Position>5</Position>
       <StateNumber>1008</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="298" parent="271" name="competition_id">
+    <column id="320" parent="273" name="competition_id">
       <NotNull>1</NotNull>
       <Position>6</Position>
       <StateNumber>1008</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="299" parent="271" name="created_at">
+    <column id="321" parent="273" name="created_at">
       <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
       <Position>7</Position>
       <StateNumber>1008</StateNumber>
       <StoredType>timestamp|0s</StoredType>
       <TypeId>1114</TypeId>
     </column>
-    <column id="300" parent="271" name="updated_at">
+    <column id="322" parent="273" name="updated_at">
       <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
       <Position>8</Position>
       <StateNumber>1008</StateNumber>
       <StoredType>timestamp|0s</StoredType>
       <TypeId>1114</TypeId>
     </column>
-    <foreign-key id="301" parent="271" name="catches_user_id_fkey">
+    <foreign-key id="323" parent="273" name="catches_user_id_fkey">
       <ColNames>user_id</ColNames>
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>16521</ObjectId>
@@ -4486,7 +4624,7 @@ pg_catalog</CollationParentNames>
       <RefKeyColPositions>1</RefKeyColPositions>
       <RefTableId>16476</RefTableId>
     </foreign-key>
-    <foreign-key id="302" parent="271" name="catches_competition_id_fkey">
+    <foreign-key id="324" parent="273" name="catches_competition_id_fkey">
       <ColNames>competition_id</ColNames>
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>16526</ObjectId>
@@ -4495,7 +4633,7 @@ pg_catalog</CollationParentNames>
       <RefKeyColPositions>1</RefKeyColPositions>
       <RefTableId>16449</RefTableId>
     </foreign-key>
-    <index id="303" parent="271" name="catches_pkey">
+    <index id="325" parent="273" name="catches_pkey">
       <ColNames>id</ColNames>
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>16519</ObjectId>
@@ -4507,53 +4645,53 @@ pg_catalog</CollationParentNames>
       <CollationIds>100</CollationIds>
       <CollationParentNames>pg_catalog</CollationParentNames>
     </index>
-    <key id="304" parent="271" name="catches_pkey">
+    <key id="326" parent="273" name="catches_pkey">
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>16520</ObjectId>
       <Primary>1</Primary>
       <StateNumber>1008</StateNumber>
       <UnderlyingIndexId>16519</UnderlyingIndexId>
     </key>
-    <column id="305" parent="272" name="id">
+    <column id="327" parent="274" name="id">
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StateNumber>1586</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="306" parent="272" name="competitionid">
+    <column id="328" parent="274" name="competitionid">
       <Position>2</Position>
       <StateNumber>1586</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="307" parent="272" name="fishtype">
+    <column id="329" parent="274" name="fishtype">
       <Position>3</Position>
       <StateNumber>1586</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="308" parent="272" name="points">
+    <column id="330" parent="274" name="points">
       <NotNull>1</NotNull>
       <Position>4</Position>
       <StateNumber>1586</StateNumber>
       <StoredType>double precision|0s</StoredType>
       <TypeId>701</TypeId>
     </column>
-    <column id="309" parent="272" name="userid">
+    <column id="331" parent="274" name="userid">
       <Position>5</Position>
       <StateNumber>1586</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="310" parent="272" name="weight">
+    <column id="332" parent="274" name="weight">
       <NotNull>1</NotNull>
       <Position>6</Position>
       <StateNumber>1586</StateNumber>
       <StoredType>double precision|0s</StoredType>
       <TypeId>701</TypeId>
     </column>
-    <index id="311" parent="272" name="catchjoined_pkey">
+    <index id="333" parent="274" name="catchjoined_pkey">
       <ColNames>id</ColNames>
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24757</ObjectId>
@@ -4565,53 +4703,53 @@ pg_catalog</CollationParentNames>
       <CollationIds>100</CollationIds>
       <CollationParentNames>pg_catalog</CollationParentNames>
     </index>
-    <key id="312" parent="272" name="catchjoined_pkey">
+    <key id="334" parent="274" name="catchjoined_pkey">
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24758</ObjectId>
       <Primary>1</Primary>
       <StateNumber>1586</StateNumber>
       <UnderlyingIndexId>24757</UnderlyingIndexId>
     </key>
-    <column id="313" parent="273" name="id">
+    <column id="335" parent="275" name="id">
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StateNumber>1599</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="314" parent="273" name="competitionid">
+    <column id="336" parent="275" name="competitionid">
       <Position>2</Position>
       <StateNumber>1599</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="315" parent="273" name="fishtype">
+    <column id="337" parent="275" name="fishtype">
       <Position>3</Position>
       <StateNumber>1599</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="316" parent="273" name="points">
+    <column id="338" parent="275" name="points">
       <NotNull>1</NotNull>
       <Position>4</Position>
       <StateNumber>1599</StateNumber>
       <StoredType>double precision|0s</StoredType>
       <TypeId>701</TypeId>
     </column>
-    <column id="317" parent="273" name="userid">
+    <column id="339" parent="275" name="userid">
       <Position>5</Position>
       <StateNumber>1599</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="318" parent="273" name="weight">
+    <column id="340" parent="275" name="weight">
       <NotNull>1</NotNull>
       <Position>6</Position>
       <StateNumber>1599</StateNumber>
       <StoredType>double precision|0s</StoredType>
       <TypeId>701</TypeId>
     </column>
-    <index id="319" parent="273" name="catchperclass_pkey">
+    <index id="341" parent="275" name="catchperclass_pkey">
       <ColNames>id</ColNames>
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24788</ObjectId>
@@ -4623,41 +4761,41 @@ pg_catalog</CollationParentNames>
       <CollationIds>100</CollationIds>
       <CollationParentNames>pg_catalog</CollationParentNames>
     </index>
-    <key id="320" parent="273" name="catchperclass_pkey">
+    <key id="342" parent="275" name="catchperclass_pkey">
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24789</ObjectId>
       <Primary>1</Primary>
       <StateNumber>1599</StateNumber>
       <UnderlyingIndexId>24788</UnderlyingIndexId>
     </key>
-    <column id="321" parent="274" name="competition_id">
+    <column id="343" parent="276" name="competition_id">
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StateNumber>1736</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="322" parent="274" name="filename">
+    <column id="344" parent="276" name="filename">
       <Position>2</Position>
       <StateNumber>1736</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="323" parent="274" name="images_order">
+    <column id="345" parent="276" name="images_order">
       <NotNull>1</NotNull>
       <Position>3</Position>
       <StateNumber>1736</StateNumber>
       <StoredType>integer|0s</StoredType>
       <TypeId>23</TypeId>
     </column>
-    <foreign-key id="324" parent="274" name="fkd36tjm3x4oje22c22jro0otcw">
+    <foreign-key id="346" parent="276" name="fkd36tjm3x4oje22c22jro0otcw">
       <ColNames>competition_id</ColNames>
       <ObjectId>24821</ObjectId>
       <StateNumber>1737</StateNumber>
       <RefKeyColPositions>2</RefKeyColPositions>
       <RefTableId>24745</RefTableId>
     </foreign-key>
-    <index id="325" parent="274" name="competition_images_pkey">
+    <index id="347" parent="276" name="competition_images_pkey">
       <ColNames>competition_id
 images_order</ColNames>
       <NameSurrogate>1</NameSurrogate>
@@ -4670,49 +4808,78 @@ images_order</ColNames>
       <CollationIds>100</CollationIds>
       <CollationParentNames>pg_catalog</CollationParentNames>
     </index>
-    <key id="326" parent="274" name="competition_images_pkey">
+    <key id="348" parent="276" name="competition_images_pkey">
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24820</ObjectId>
       <Primary>1</Primary>
       <StateNumber>1736</StateNumber>
       <UnderlyingIndexId>24819</UnderlyingIndexId>
     </key>
-    <column id="327" parent="275" name="id">
+    <column id="349" parent="277" name="id">
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StateNumber>1851</StateNumber>
+      <StoredType>uuid|0s</StoredType>
+      <TypeId>2950</TypeId>
+    </column>
+    <column id="350" parent="277" name="title">
+      <Position>2</Position>
+      <StateNumber>1851</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <index id="351" parent="277" name="competition_one_to_many_pkey">
+      <ColNames>id</ColNames>
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>24850</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>1851</StateNumber>
+      <Unique>1</Unique>
+      <AccessMethodId>403</AccessMethodId>
+    </index>
+    <key id="352" parent="277" name="competition_one_to_many_pkey">
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>24851</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>1851</StateNumber>
+      <UnderlyingIndexId>24850</UnderlyingIndexId>
+    </key>
+    <column id="353" parent="278" name="id">
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StateNumber>863</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="328" parent="275" name="name">
+    <column id="354" parent="278" name="name">
       <NotNull>1</NotNull>
       <Position>2</Position>
       <StateNumber>863</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="329" parent="275" name="date">
+    <column id="355" parent="278" name="date">
       <NotNull>1</NotNull>
       <Position>3</Position>
       <StateNumber>863</StateNumber>
       <StoredType>timestamp|0s</StoredType>
       <TypeId>1114</TypeId>
     </column>
-    <column id="330" parent="275" name="created_at">
+    <column id="356" parent="278" name="created_at">
       <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
       <Position>4</Position>
       <StateNumber>863</StateNumber>
       <StoredType>timestamp|0s</StoredType>
       <TypeId>1114</TypeId>
     </column>
-    <column id="331" parent="275" name="updated_at">
+    <column id="357" parent="278" name="updated_at">
       <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
       <Position>5</Position>
       <StateNumber>863</StateNumber>
       <StoredType>timestamp|0s</StoredType>
       <TypeId>1114</TypeId>
     </column>
-    <index id="332" parent="275" name="competitions_pkey">
+    <index id="358" parent="278" name="competitions_pkey">
       <ColNames>id</ColNames>
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>16456</ObjectId>
@@ -4724,39 +4891,74 @@ images_order</ColNames>
       <CollationIds>100</CollationIds>
       <CollationParentNames>pg_catalog</CollationParentNames>
     </index>
-    <key id="333" parent="275" name="competitions_pkey">
+    <key id="359" parent="278" name="competitions_pkey">
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>16457</ObjectId>
       <Primary>1</Primary>
       <StateNumber>863</StateNumber>
       <UnderlyingIndexId>16456</UnderlyingIndexId>
     </key>
-    <column id="334" parent="276" name="competition_type">
+    <column id="360" parent="279" name="id">
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StateNumber>1852</StateNumber>
+      <StoredType>uuid|0s</StoredType>
+      <TypeId>2950</TypeId>
+    </column>
+    <column id="361" parent="279" name="date">
+      <Position>2</Position>
+      <StateNumber>1852</StateNumber>
+      <StoredType>timestamp(6)|0s</StoredType>
+      <TypeId>1114</TypeId>
+    </column>
+    <column id="362" parent="279" name="name">
+      <Position>3</Position>
+      <StateNumber>1852</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <index id="363" parent="279" name="competitions_many_to_many_pkey">
+      <ColNames>id</ColNames>
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>24855</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>1852</StateNumber>
+      <Unique>1</Unique>
+      <AccessMethodId>403</AccessMethodId>
+    </index>
+    <key id="364" parent="279" name="competitions_many_to_many_pkey">
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>24856</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>1852</StateNumber>
+      <UnderlyingIndexId>24855</UnderlyingIndexId>
+    </key>
+    <column id="365" parent="280" name="competition_type">
       <Position>1</Position>
       <StateNumber>1574</StateNumber>
       <StoredType>varchar(31)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="335" parent="276" name="id">
+    <column id="366" parent="280" name="id">
       <NotNull>1</NotNull>
       <Position>2</Position>
       <StateNumber>1574</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="336" parent="276" name="date">
+    <column id="367" parent="280" name="date">
       <Position>3</Position>
       <StateNumber>1574</StateNumber>
       <StoredType>timestamp(6)|0s</StoredType>
       <TypeId>1114</TypeId>
     </column>
-    <column id="337" parent="276" name="name">
+    <column id="368" parent="280" name="name">
       <Position>4</Position>
       <StateNumber>1574</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <index id="338" parent="276" name="competitionsingletable_pkey">
+    <index id="369" parent="280" name="competitionsingletable_pkey">
       <ColNames>id</ColNames>
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24750</ObjectId>
@@ -4768,59 +4970,59 @@ images_order</ColNames>
       <CollationIds>100</CollationIds>
       <CollationParentNames>pg_catalog</CollationParentNames>
     </index>
-    <key id="339" parent="276" name="competitionsingletable_pkey">
+    <key id="370" parent="280" name="competitionsingletable_pkey">
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24751</ObjectId>
       <Primary>1</Primary>
       <StateNumber>1574</StateNumber>
       <UnderlyingIndexId>24750</UnderlyingIndexId>
     </key>
-    <column id="340" parent="277" name="id">
+    <column id="371" parent="281" name="id">
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StateNumber>1600</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="341" parent="277" name="competitionid">
+    <column id="372" parent="281" name="competitionid">
       <Position>2</Position>
       <StateNumber>1600</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="342" parent="277" name="fishtype">
+    <column id="373" parent="281" name="fishtype">
       <Position>3</Position>
       <StateNumber>1600</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="343" parent="277" name="points">
+    <column id="374" parent="281" name="points">
       <NotNull>1</NotNull>
       <Position>4</Position>
       <StateNumber>1600</StateNumber>
       <StoredType>double precision|0s</StoredType>
       <TypeId>701</TypeId>
     </column>
-    <column id="344" parent="277" name="userid">
+    <column id="375" parent="281" name="userid">
       <Position>5</Position>
       <StateNumber>1600</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="345" parent="277" name="weight">
+    <column id="376" parent="281" name="weight">
       <NotNull>1</NotNull>
       <Position>6</Position>
       <StateNumber>1600</StateNumber>
       <StoredType>double precision|0s</StoredType>
       <TypeId>701</TypeId>
     </column>
-    <column id="346" parent="277" name="daytime">
+    <column id="377" parent="281" name="daytime">
       <Position>7</Position>
       <StateNumber>1600</StateNumber>
       <StoredType>timestamp(6)|0s</StoredType>
       <TypeId>1114</TypeId>
     </column>
-    <index id="347" parent="277" name="daycatch_pkey">
+    <index id="378" parent="281" name="daycatch_pkey">
       <ColNames>id</ColNames>
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24795</ObjectId>
@@ -4832,40 +5034,40 @@ images_order</ColNames>
       <CollationIds>100</CollationIds>
       <CollationParentNames>pg_catalog</CollationParentNames>
     </index>
-    <key id="348" parent="277" name="daycatch_pkey">
+    <key id="379" parent="281" name="daycatch_pkey">
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24796</ObjectId>
       <Primary>1</Primary>
       <StateNumber>1600</StateNumber>
       <UnderlyingIndexId>24795</UnderlyingIndexId>
     </key>
-    <column id="349" parent="278" name="baittype">
+    <column id="380" parent="282" name="baittype">
       <Position>1</Position>
       <StateNumber>1587</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="350" parent="278" name="rodtype">
+    <column id="381" parent="282" name="rodtype">
       <Position>2</Position>
       <StateNumber>1587</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="351" parent="278" name="catch_id">
+    <column id="382" parent="282" name="catch_id">
       <NotNull>1</NotNull>
       <Position>3</Position>
       <StateNumber>1587</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <foreign-key id="352" parent="278" name="fk5xvlrxxkdu3okfncpd71ctypn">
+    <foreign-key id="383" parent="282" name="fk5xvlrxxkdu3okfncpd71ctypn">
       <ColNames>catch_id</ColNames>
       <ObjectId>24773</ObjectId>
       <StateNumber>1589</StateNumber>
       <RefKeyColPositions>1</RefKeyColPositions>
       <RefTableId>24752</RefTableId>
     </foreign-key>
-    <index id="353" parent="278" name="feedercatch_pkey">
+    <index id="384" parent="282" name="feedercatch_pkey">
       <ColNames>catch_id</ColNames>
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24764</ObjectId>
@@ -4877,59 +5079,59 @@ images_order</ColNames>
       <CollationIds>100</CollationIds>
       <CollationParentNames>pg_catalog</CollationParentNames>
     </index>
-    <key id="354" parent="278" name="feedercatch_pkey">
+    <key id="385" parent="282" name="feedercatch_pkey">
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24765</ObjectId>
       <Primary>1</Primary>
       <StateNumber>1587</StateNumber>
       <UnderlyingIndexId>24764</UnderlyingIndexId>
     </key>
-    <column id="355" parent="279" name="id">
+    <column id="386" parent="283" name="id">
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StateNumber>1601</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="356" parent="279" name="competitionid">
+    <column id="387" parent="283" name="competitionid">
       <Position>2</Position>
       <StateNumber>1601</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="357" parent="279" name="fishtype">
+    <column id="388" parent="283" name="fishtype">
       <Position>3</Position>
       <StateNumber>1601</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="358" parent="279" name="points">
+    <column id="389" parent="283" name="points">
       <NotNull>1</NotNull>
       <Position>4</Position>
       <StateNumber>1601</StateNumber>
       <StoredType>double precision|0s</StoredType>
       <TypeId>701</TypeId>
     </column>
-    <column id="359" parent="279" name="userid">
+    <column id="390" parent="283" name="userid">
       <Position>5</Position>
       <StateNumber>1601</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="360" parent="279" name="weight">
+    <column id="391" parent="283" name="weight">
       <NotNull>1</NotNull>
       <Position>6</Position>
       <StateNumber>1601</StateNumber>
       <StoredType>double precision|0s</StoredType>
       <TypeId>701</TypeId>
     </column>
-    <column id="361" parent="279" name="nighttime">
+    <column id="392" parent="283" name="nighttime">
       <Position>7</Position>
       <StateNumber>1601</StateNumber>
       <StoredType>timestamp(6)|0s</StoredType>
       <TypeId>1114</TypeId>
     </column>
-    <index id="362" parent="279" name="nightcatch_pkey">
+    <index id="393" parent="283" name="nightcatch_pkey">
       <ColNames>id</ColNames>
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24802</ObjectId>
@@ -4941,57 +5143,57 @@ images_order</ColNames>
       <CollationIds>100</CollationIds>
       <CollationParentNames>pg_catalog</CollationParentNames>
     </index>
-    <key id="363" parent="279" name="nightcatch_pkey">
+    <key id="394" parent="283" name="nightcatch_pkey">
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24803</ObjectId>
       <Primary>1</Primary>
       <StateNumber>1601</StateNumber>
       <UnderlyingIndexId>24802</UnderlyingIndexId>
     </key>
-    <column id="364" parent="280" name="id">
+    <column id="395" parent="284" name="id">
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StateNumber>1541</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="365" parent="280" name="competitionid">
+    <column id="396" parent="284" name="competitionid">
       <Position>2</Position>
       <StateNumber>1541</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="366" parent="280" name="email">
+    <column id="397" parent="284" name="email">
       <Position>3</Position>
       <StateNumber>1541</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="367" parent="280" name="name">
+    <column id="398" parent="284" name="name">
       <Position>4</Position>
       <StateNumber>1541</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="368" parent="280" name="phonenumber">
+    <column id="399" parent="284" name="phonenumber">
       <Position>5</Position>
       <StateNumber>1541</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="369" parent="280" name="rating">
+    <column id="400" parent="284" name="rating">
       <Position>6</Position>
       <StateNumber>1541</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="370" parent="280" name="organizationname">
+    <column id="401" parent="284" name="organizationname">
       <Position>7</Position>
       <StateNumber>1541</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <index id="371" parent="280" name="organizer_pkey">
+    <index id="402" parent="284" name="organizer_pkey">
       <ColNames>id</ColNames>
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24736</ObjectId>
@@ -5003,57 +5205,57 @@ images_order</ColNames>
       <CollationIds>100</CollationIds>
       <CollationParentNames>pg_catalog</CollationParentNames>
     </index>
-    <key id="372" parent="280" name="organizer_pkey">
+    <key id="403" parent="284" name="organizer_pkey">
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24737</ObjectId>
       <Primary>1</Primary>
       <StateNumber>1541</StateNumber>
       <UnderlyingIndexId>24736</UnderlyingIndexId>
     </key>
-    <column id="373" parent="281" name="id">
+    <column id="404" parent="285" name="id">
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StateNumber>1542</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="374" parent="281" name="competitionid">
+    <column id="405" parent="285" name="competitionid">
       <Position>2</Position>
       <StateNumber>1542</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="375" parent="281" name="email">
+    <column id="406" parent="285" name="email">
       <Position>3</Position>
       <StateNumber>1542</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="376" parent="281" name="name">
+    <column id="407" parent="285" name="name">
       <Position>4</Position>
       <StateNumber>1542</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="377" parent="281" name="phonenumber">
+    <column id="408" parent="285" name="phonenumber">
       <Position>5</Position>
       <StateNumber>1542</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="378" parent="281" name="rating">
+    <column id="409" parent="285" name="rating">
       <Position>6</Position>
       <StateNumber>1542</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="379" parent="281" name="fishingexperience">
+    <column id="410" parent="285" name="fishingexperience">
       <Position>7</Position>
       <StateNumber>1542</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <index id="380" parent="281" name="participant_pkey">
+    <index id="411" parent="285" name="participant_pkey">
       <ColNames>id</ColNames>
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24743</ObjectId>
@@ -5065,40 +5267,40 @@ images_order</ColNames>
       <CollationIds>100</CollationIds>
       <CollationParentNames>pg_catalog</CollationParentNames>
     </index>
-    <key id="381" parent="281" name="participant_pkey">
+    <key id="412" parent="285" name="participant_pkey">
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24744</ObjectId>
       <Primary>1</Primary>
       <StateNumber>1542</StateNumber>
       <UnderlyingIndexId>24743</UnderlyingIndexId>
     </key>
-    <column id="382" parent="282" name="luretype">
+    <column id="413" parent="286" name="luretype">
       <Position>1</Position>
       <StateNumber>1588</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="383" parent="282" name="rodtype">
+    <column id="414" parent="286" name="rodtype">
       <Position>2</Position>
       <StateNumber>1588</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="384" parent="282" name="catch_id">
+    <column id="415" parent="286" name="catch_id">
       <NotNull>1</NotNull>
       <Position>3</Position>
       <StateNumber>1588</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <foreign-key id="385" parent="282" name="fka4n1myah19aevotfiduukh2y3">
+    <foreign-key id="416" parent="286" name="fka4n1myah19aevotfiduukh2y3">
       <ColNames>catch_id</ColNames>
       <ObjectId>24778</ObjectId>
       <StateNumber>1590</StateNumber>
       <RefKeyColPositions>1</RefKeyColPositions>
       <RefTableId>24752</RefTableId>
     </foreign-key>
-    <index id="386" parent="282" name="spinningcatch_pkey">
+    <index id="417" parent="286" name="spinningcatch_pkey">
       <ColNames>catch_id</ColNames>
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24771</ObjectId>
@@ -5110,14 +5312,14 @@ images_order</ColNames>
       <CollationIds>100</CollationIds>
       <CollationParentNames>pg_catalog</CollationParentNames>
     </index>
-    <key id="387" parent="282" name="spinningcatch_pkey">
+    <key id="418" parent="286" name="spinningcatch_pkey">
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24772</ObjectId>
       <Primary>1</Primary>
       <StateNumber>1588</StateNumber>
       <UnderlyingIndexId>24771</UnderlyingIndexId>
     </key>
-    <column id="388" parent="283" name="id">
+    <column id="419" parent="287" name="id">
       <IdentityKind>by-default</IdentityKind>
       <NotNull>1</NotNull>
       <Position>1</Position>
@@ -5126,46 +5328,46 @@ images_order</ColNames>
       <SequenceId>24723</SequenceId>
       <TypeId>20</TypeId>
     </column>
-    <column id="389" parent="283" name="date_created">
+    <column id="420" parent="287" name="date_created">
       <NotNull>1</NotNull>
       <Position>2</Position>
       <StateNumber>1524</StateNumber>
       <StoredType>timestamp(6)|0s</StoredType>
       <TypeId>1114</TypeId>
     </column>
-    <column id="390" parent="283" name="description">
+    <column id="421" parent="287" name="description">
       <Position>3</Position>
       <StateNumber>1524</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="391" parent="283" name="ischeck">
+    <column id="422" parent="287" name="ischeck">
       <NotNull>1</NotNull>
       <Position>4</Position>
       <StateNumber>1524</StateNumber>
       <StoredType>boolean|0s</StoredType>
       <TypeId>16</TypeId>
     </column>
-    <column id="392" parent="283" name="createdby">
+    <column id="423" parent="287" name="createdby">
       <Position>5</Position>
       <StateNumber>1524</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="393" parent="283" name="lastupdated">
+    <column id="424" parent="287" name="lastupdated">
       <Position>6</Position>
       <StateNumber>1524</StateNumber>
       <StoredType>timestamp(6)|0s</StoredType>
       <TypeId>1114</TypeId>
     </column>
-    <column id="394" parent="283" name="name">
+    <column id="425" parent="287" name="name">
       <NotNull>1</NotNull>
       <Position>7</Position>
       <StateNumber>1524</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <index id="395" parent="283" name="test_entity_pkey">
+    <index id="426" parent="287" name="test_entity_pkey">
       <ColNames>id</ColNames>
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24729</ObjectId>
@@ -5174,82 +5376,127 @@ images_order</ColNames>
       <Unique>1</Unique>
       <AccessMethodId>403</AccessMethodId>
     </index>
-    <key id="396" parent="283" name="test_entity_pkey">
+    <key id="427" parent="287" name="test_entity_pkey">
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>24730</ObjectId>
       <Primary>1</Primary>
       <StateNumber>1524</StateNumber>
       <UnderlyingIndexId>24729</UnderlyingIndexId>
     </key>
-    <check id="397" parent="284" name="users_rating_check">
+    <column id="428" parent="288" name="user_id">
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StateNumber>1853</StateNumber>
+      <StoredType>uuid|0s</StoredType>
+      <TypeId>2950</TypeId>
+    </column>
+    <column id="429" parent="288" name="competition_id">
+      <NotNull>1</NotNull>
+      <Position>2</Position>
+      <StateNumber>1853</StateNumber>
+      <StoredType>uuid|0s</StoredType>
+      <TypeId>2950</TypeId>
+    </column>
+    <foreign-key id="430" parent="288" name="fkj7mgdn5w58me40c5ufi5gjd2u">
+      <ColNames>user_id</ColNames>
+      <ObjectId>24890</ObjectId>
+      <StateNumber>1860</StateNumber>
+      <RefKeyColPositions>1</RefKeyColPositions>
+      <RefTableId>24862</RefTableId>
+    </foreign-key>
+    <foreign-key id="431" parent="288" name="fk5jkv4j17vn37ldjb4jonndwwj">
+      <ColNames>competition_id</ColNames>
+      <ObjectId>24885</ObjectId>
+      <StateNumber>1859</StateNumber>
+      <RefKeyColPositions>1</RefKeyColPositions>
+      <RefTableId>24852</RefTableId>
+    </foreign-key>
+    <index id="432" parent="288" name="user_competition_pkey">
+      <ColNames>user_id
+competition_id</ColNames>
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>24860</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>1853</StateNumber>
+      <Unique>1</Unique>
+      <AccessMethodId>403</AccessMethodId>
+    </index>
+    <key id="433" parent="288" name="user_competition_pkey">
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>24861</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>1853</StateNumber>
+      <UnderlyingIndexId>24860</UnderlyingIndexId>
+    </key>
+    <check id="434" parent="289" name="users_rating_check">
       <ColNames>rating</ColNames>
       <ObjectId>16481</ObjectId>
       <Predicate>(rating &gt;= (0)::numeric) AND (rating &lt;= (10)::numeric)</Predicate>
       <StateNumber>867</StateNumber>
     </check>
-    <column id="398" parent="284" name="id">
+    <column id="435" parent="289" name="id">
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StateNumber>867</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="399" parent="284" name="name">
+    <column id="436" parent="289" name="name">
       <NotNull>1</NotNull>
       <Position>2</Position>
       <StateNumber>867</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="400" parent="284" name="email">
+    <column id="437" parent="289" name="email">
       <NotNull>1</NotNull>
       <Position>3</Position>
       <StateNumber>867</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="401" parent="284" name="phone_number">
+    <column id="438" parent="289" name="phone_number">
       <NotNull>1</NotNull>
       <Position>4</Position>
       <StateNumber>867</StateNumber>
       <StoredType>varchar(15)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="402" parent="284" name="role">
+    <column id="439" parent="289" name="role">
       <NotNull>1</NotNull>
       <Position>5</Position>
       <StateNumber>867</StateNumber>
       <StoredType>role_type|0s</StoredType>
       <TypeId>16390</TypeId>
     </column>
-    <column id="403" parent="284" name="rating">
+    <column id="440" parent="289" name="rating">
       <Position>6</Position>
       <StateNumber>867</StateNumber>
       <StoredType>numeric(3,2 digit)|0s</StoredType>
       <TypeId>1700</TypeId>
     </column>
-    <column id="404" parent="284" name="competition_id">
+    <column id="441" parent="289" name="competition_id">
       <NotNull>1</NotNull>
       <Position>7</Position>
       <StateNumber>867</StateNumber>
       <StoredType>varchar(255)|0s</StoredType>
       <TypeId>1043</TypeId>
     </column>
-    <column id="405" parent="284" name="created_at">
+    <column id="442" parent="289" name="created_at">
       <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
       <Position>8</Position>
       <StateNumber>867</StateNumber>
       <StoredType>timestamp|0s</StoredType>
       <TypeId>1114</TypeId>
     </column>
-    <column id="406" parent="284" name="updated_at">
+    <column id="443" parent="289" name="updated_at">
       <DefaultExpression>CURRENT_TIMESTAMP</DefaultExpression>
       <Position>9</Position>
       <StateNumber>867</StateNumber>
       <StoredType>timestamp|0s</StoredType>
       <TypeId>1114</TypeId>
     </column>
-    <foreign-key id="407" parent="284" name="fk_competition">
+    <foreign-key id="444" parent="289" name="fk_competition">
       <ColNames>competition_id</ColNames>
       <ObjectId>16488</ObjectId>
       <OnDelete>cascade</OnDelete>
@@ -5257,7 +5504,7 @@ images_order</ColNames>
       <RefKeyColPositions>1</RefKeyColPositions>
       <RefTableId>16449</RefTableId>
     </foreign-key>
-    <index id="408" parent="284" name="users_pkey">
+    <index id="445" parent="289" name="users_pkey">
       <ColNames>id</ColNames>
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>16484</ObjectId>
@@ -5269,7 +5516,7 @@ images_order</ColNames>
       <CollationIds>100</CollationIds>
       <CollationParentNames>pg_catalog</CollationParentNames>
     </index>
-    <index id="409" parent="284" name="users_email_key">
+    <index id="446" parent="289" name="users_email_key">
       <ColNames>email</ColNames>
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>16486</ObjectId>
@@ -5280,18 +5527,167 @@ images_order</ColNames>
       <CollationIds>100</CollationIds>
       <CollationParentNames>pg_catalog</CollationParentNames>
     </index>
-    <key id="410" parent="284" name="users_pkey">
+    <key id="447" parent="289" name="users_pkey">
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>16485</ObjectId>
       <Primary>1</Primary>
       <StateNumber>867</StateNumber>
       <UnderlyingIndexId>16484</UnderlyingIndexId>
     </key>
-    <key id="411" parent="284" name="users_email_key">
+    <key id="448" parent="289" name="users_email_key">
       <NameSurrogate>1</NameSurrogate>
       <ObjectId>16487</ObjectId>
       <StateNumber>867</StateNumber>
       <UnderlyingIndexId>16486</UnderlyingIndexId>
+    </key>
+    <check id="449" parent="290" name="users_many_to_many_role_check">
+      <ColNames>role</ColNames>
+      <ObjectId>24865</ObjectId>
+      <Predicate>(role)::text = ANY ((ARRAY[&apos;ORGANIZER&apos;::character varying, &apos;PARTICIPANT&apos;::character varying])::text[])</Predicate>
+      <StateNumber>1854</StateNumber>
+    </check>
+    <column id="450" parent="290" name="id">
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StateNumber>1854</StateNumber>
+      <StoredType>uuid|0s</StoredType>
+      <TypeId>2950</TypeId>
+    </column>
+    <column id="451" parent="290" name="email">
+      <Position>2</Position>
+      <StateNumber>1854</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="452" parent="290" name="name">
+      <Position>3</Position>
+      <StateNumber>1854</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="453" parent="290" name="phonenumber">
+      <Position>4</Position>
+      <StateNumber>1854</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="454" parent="290" name="rating">
+      <Position>5</Position>
+      <StateNumber>1854</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="455" parent="290" name="role">
+      <Position>6</Position>
+      <StateNumber>1854</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <index id="456" parent="290" name="users_many_to_many_pkey">
+      <ColNames>id</ColNames>
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>24868</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>1854</StateNumber>
+      <Unique>1</Unique>
+      <AccessMethodId>403</AccessMethodId>
+    </index>
+    <key id="457" parent="290" name="users_many_to_many_pkey">
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>24869</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>1854</StateNumber>
+      <UnderlyingIndexId>24868</UnderlyingIndexId>
+    </key>
+    <check id="458" parent="291" name="users_one_to_one_role_check">
+      <ColNames>role</ColNames>
+      <ObjectId>24873</ObjectId>
+      <Predicate>(role)::text = ANY ((ARRAY[&apos;ORGANIZER&apos;::character varying, &apos;PARTICIPANT&apos;::character varying])::text[])</Predicate>
+      <StateNumber>1855</StateNumber>
+    </check>
+    <column id="459" parent="291" name="id">
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StateNumber>1855</StateNumber>
+      <StoredType>uuid|0s</StoredType>
+      <TypeId>2950</TypeId>
+    </column>
+    <column id="460" parent="291" name="competitionid">
+      <Position>2</Position>
+      <StateNumber>1855</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="461" parent="291" name="email">
+      <Position>3</Position>
+      <StateNumber>1855</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="462" parent="291" name="name">
+      <Position>4</Position>
+      <StateNumber>1855</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="463" parent="291" name="phonenumber">
+      <Position>5</Position>
+      <StateNumber>1855</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="464" parent="291" name="rating">
+      <Position>6</Position>
+      <StateNumber>1855</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="465" parent="291" name="role">
+      <Position>7</Position>
+      <StateNumber>1855</StateNumber>
+      <StoredType>varchar(255)|0s</StoredType>
+      <TypeId>1043</TypeId>
+    </column>
+    <column id="466" parent="291" name="address_id">
+      <Position>8</Position>
+      <StateNumber>1855</StateNumber>
+      <StoredType>uuid|0s</StoredType>
+      <TypeId>2950</TypeId>
+    </column>
+    <foreign-key id="467" parent="291" name="fkese8lhj87bs89hicnfejxp6sn">
+      <ColNames>address_id</ColNames>
+      <ObjectId>24895</ObjectId>
+      <StateNumber>1861</StateNumber>
+      <RefKeyColPositions>1</RefKeyColPositions>
+      <RefTableId>24833</RefTableId>
+    </foreign-key>
+    <index id="468" parent="291" name="users_one_to_one_pkey">
+      <ColNames>id</ColNames>
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>24876</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>1855</StateNumber>
+      <Unique>1</Unique>
+      <AccessMethodId>403</AccessMethodId>
+    </index>
+    <index id="469" parent="291" name="uk40mbknnlawa8qu7y80jlxwlnh">
+      <ColNames>address_id</ColNames>
+      <ObjectId>24878</ObjectId>
+      <StateNumber>1857</StateNumber>
+      <Unique>1</Unique>
+      <AccessMethodId>403</AccessMethodId>
+    </index>
+    <key id="470" parent="291" name="users_one_to_one_pkey">
+      <NameSurrogate>1</NameSurrogate>
+      <ObjectId>24877</ObjectId>
+      <Primary>1</Primary>
+      <StateNumber>1855</StateNumber>
+      <UnderlyingIndexId>24876</UnderlyingIndexId>
+    </key>
+    <key id="471" parent="291" name="uk40mbknnlawa8qu7y80jlxwlnh">
+      <ObjectId>24879</ObjectId>
+      <StateNumber>1857</StateNumber>
+      <UnderlyingIndexId>24878</UnderlyingIndexId>
     </key>
   </database-model>
 </dataSource>

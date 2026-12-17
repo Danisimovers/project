@@ -51,5 +51,14 @@ public class Constants {
     public static final String DEFAULT_CREATED_BY = "system";
     public static final String TEST_ENT ="test_entity";
     public static final String DATE_CREAT = "date_created";
+    public static final String HQL_ONE_TO_ONE = "FROM UserOneToOne";
+    public static final String NatSQL_ONE_TO_ONE ="SELECT * FROM users_one_to_one";
+    public static final String HQL_MANY_TO_ONE = "FROM CatchManyToOne";
+    public static final String NatSQL_MANY_TO_ONE ="SELECT * FROM catch_many_to_one";
+    public static final String HQL_MANY_TO_MANY = "SELECT u.name, COUNT(c) FROM UserManyToMany u JOIN u.competitions c GROUP BY u.name";
+    public static final String NatSQL_MANY_TO_MANY = "SELECT u.name, COUNT(uc.competition_id) " +
+            "FROM users_many_to_many u " +
+            "JOIN user_competition uc ON u.id = uc.user_id " +
+            "GROUP BY u.name";
 
 }

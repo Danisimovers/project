@@ -8,7 +8,7 @@ import lombok.Setter;
 @Getter
 @Setter
 @Entity(name = "SpinningCatch")
-@PrimaryKeyJoinColumn(name = "catch_id") // внешний ключ на родительский класс
+@PrimaryKeyJoinColumn(name = "catch_id")
 public class SpinningCatch extends Catch {
 
     private String lureType;

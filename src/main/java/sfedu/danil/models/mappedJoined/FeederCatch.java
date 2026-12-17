@@ -8,7 +8,7 @@ import lombok.Setter;
 @Getter
 @Setter
 @Entity(name = "FeederCatch")
-@PrimaryKeyJoinColumn(name = "catch_id") // указываем внешний ключ, который ссылается на родительскую таблицу
+@PrimaryKeyJoinColumn(name = "catch_id")
 public class FeederCatch extends Catch {
 
     private String baitType;

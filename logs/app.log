@@ -2058,3 +2058,284 @@ org.hibernate.UnknownEntityTypeException: Unable to locate entity descriptor: sf
 2025-04-30 12:36:06 INFO  CompetitionImageSingleTableDao:85 - Удаление изображения img2.jpg из соревнования e407c0dd-e88a-48d0-880d-67cfc6b1c39e
 2025-04-30 12:36:06 INFO  CompetitionImageSingleTableDao:94 - Изображение img2.jpg успешно удалено из соревнования e407c0dd-e88a-48d0-880d-67cfc6b1c39e
 2025-04-30 12:36:06 INFO  pooling:607 - HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/fish_match]
+2025-05-13 20:16:08 INFO  PersistenceXmlParser:228 - HHH000318: Could not find any META-INF/persistence.xml file in the classpath
+2025-05-13 20:23:41 INFO  PersistenceXmlParser:228 - HHH000318: Could not find any META-INF/persistence.xml file in the classpath
+2025-05-13 20:26:03 INFO  PersistenceXmlParser:228 - HHH000318: Could not find any META-INF/persistence.xml file in the classpath
+2025-05-13 20:42:07 INFO  LogHelper:31 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-05-13 20:42:08 INFO  Version:44 - HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-05-13 20:42:08 INFO  RegionFactoryInitiator:50 - HHH000026: Second-level cache disabled
+2025-05-13 20:42:08 WARN  pooling:81 - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-05-13 20:42:08 INFO  pooling:136 - HHH10001005: Loaded JDBC driver class: org.postgresql.Driver
+2025-05-13 20:42:08 INFO  pooling:158 - HHH10001012: Connecting with JDBC URL [jdbc:postgresql://localhost:5432/fish_match]
+2025-05-13 20:42:08 INFO  pooling:167 - HHH10001001: Connection properties: {password=****, user=postgres}
+2025-05-13 20:42:08 INFO  pooling:171 - HHH10001003: Autocommit mode: false
+2025-05-13 20:42:08 INFO  pooling:372 - HHH10001115: Connection pool size: 20 (min=1)
+2025-05-13 20:42:08 WARN  deprecation:153 - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-05-13 20:42:09 INFO  JtaPlatformInitiator:59 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-05-13 20:42:09 INFO  access:52 - HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@75f8d9b0] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2025-05-13 20:42:10 WARN  SqlExceptionHelper:238 - SQL Warning Code: 0, SQLState: 00000
+2025-05-13 20:42:10 WARN  SqlExceptionHelper:239 - ограничение "uk40mbknnlawa8qu7y80jlxwlnh" в таблице "users_one_to_one" не существует, пропускается
+2025-05-13 20:42:10 INFO  UserManyToManyDao:30 - HQL запрос выполнен за 289 мс
+2025-05-13 20:42:10 INFO  UserManyToManyDao:48 - Native SQL запрос выполнен за 16 мс
+2025-05-13 20:42:10 INFO  UserManyToManyDao:65 - Criteria API запрос выполнен за 7 мс
+2025-05-13 20:54:00 INFO  LogHelper:31 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-05-13 20:54:00 INFO  Version:44 - HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-05-13 20:54:00 INFO  RegionFactoryInitiator:50 - HHH000026: Second-level cache disabled
+2025-05-13 20:54:00 WARN  pooling:81 - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-05-13 20:54:00 INFO  pooling:136 - HHH10001005: Loaded JDBC driver class: org.postgresql.Driver
+2025-05-13 20:54:00 INFO  pooling:158 - HHH10001012: Connecting with JDBC URL [jdbc:postgresql://localhost:5432/fish_match]
+2025-05-13 20:54:00 INFO  pooling:167 - HHH10001001: Connection properties: {password=****, user=postgres}
+2025-05-13 20:54:00 INFO  pooling:171 - HHH10001003: Autocommit mode: false
+2025-05-13 20:54:00 INFO  pooling:372 - HHH10001115: Connection pool size: 20 (min=1)
+2025-05-13 20:54:01 WARN  deprecation:153 - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-05-13 20:54:02 INFO  JtaPlatformInitiator:59 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-05-13 20:54:02 INFO  access:52 - HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@49d979c4] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2025-05-13 20:54:02 INFO  CatchManyToOneDao:28 - HQL запрос выполнен за 177 мс
+2025-05-13 20:54:02 INFO  CatchManyToOneDao:28 - HQL запрос выполнен за 1 мс
+2025-05-13 20:54:02 INFO  CatchManyToOneDao:28 - HQL запрос выполнен за 0 мс
+2025-05-13 20:54:57 INFO  LogHelper:31 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-05-13 20:54:57 INFO  Version:44 - HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-05-13 20:54:57 INFO  RegionFactoryInitiator:50 - HHH000026: Second-level cache disabled
+2025-05-13 20:54:57 WARN  pooling:81 - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-05-13 20:54:57 INFO  pooling:136 - HHH10001005: Loaded JDBC driver class: org.postgresql.Driver
+2025-05-13 20:54:57 INFO  pooling:158 - HHH10001012: Connecting with JDBC URL [jdbc:postgresql://localhost:5432/fish_match]
+2025-05-13 20:54:57 INFO  pooling:167 - HHH10001001: Connection properties: {password=****, user=postgres}
+2025-05-13 20:54:57 INFO  pooling:171 - HHH10001003: Autocommit mode: false
+2025-05-13 20:54:57 INFO  pooling:372 - HHH10001115: Connection pool size: 20 (min=1)
+2025-05-13 20:54:57 WARN  deprecation:153 - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-05-13 20:54:59 INFO  JtaPlatformInitiator:59 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-05-13 20:54:59 INFO  access:52 - HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@26712838] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2025-05-13 20:54:59 INFO  UserManyToManyDao:30 - HQL запрос выполнен за 262 мс
+2025-05-13 20:54:59 INFO  UserManyToManyDao:48 - Native SQL запрос выполнен за 14 мс
+2025-05-13 20:54:59 INFO  UserManyToManyDao:65 - Criteria API запрос выполнен за 15 мс
+2025-05-13 20:55:33 INFO  LogHelper:31 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-05-13 20:55:33 INFO  Version:44 - HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-05-13 20:55:33 INFO  RegionFactoryInitiator:50 - HHH000026: Second-level cache disabled
+2025-05-13 20:55:33 WARN  pooling:81 - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-05-13 20:55:33 INFO  pooling:136 - HHH10001005: Loaded JDBC driver class: org.postgresql.Driver
+2025-05-13 20:55:33 INFO  pooling:158 - HHH10001012: Connecting with JDBC URL [jdbc:postgresql://localhost:5432/fish_match]
+2025-05-13 20:55:33 INFO  pooling:167 - HHH10001001: Connection properties: {password=****, user=postgres}
+2025-05-13 20:55:33 INFO  pooling:171 - HHH10001003: Autocommit mode: false
+2025-05-13 20:55:33 INFO  pooling:372 - HHH10001115: Connection pool size: 20 (min=1)
+2025-05-13 20:55:33 WARN  deprecation:153 - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-05-13 20:55:34 INFO  JtaPlatformInitiator:59 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-05-13 20:55:34 INFO  access:52 - HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@14ad42] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2025-05-13 20:55:35 INFO  CatchManyToOneDao:28 - HQL запрос выполнен за 176 мс
+2025-05-13 20:55:35 INFO  CatchManyToOneDao:42 - Native SQL запрос выполнен за 16 мс
+2025-05-13 20:56:47 INFO  LogHelper:31 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-05-13 20:56:47 INFO  Version:44 - HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-05-13 20:56:47 INFO  RegionFactoryInitiator:50 - HHH000026: Second-level cache disabled
+2025-05-13 20:56:47 WARN  pooling:81 - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-05-13 20:56:47 INFO  pooling:136 - HHH10001005: Loaded JDBC driver class: org.postgresql.Driver
+2025-05-13 20:56:47 INFO  pooling:158 - HHH10001012: Connecting with JDBC URL [jdbc:postgresql://localhost:5432/fish_match]
+2025-05-13 20:56:47 INFO  pooling:167 - HHH10001001: Connection properties: {password=****, user=postgres}
+2025-05-13 20:56:47 INFO  pooling:171 - HHH10001003: Autocommit mode: false
+2025-05-13 20:56:47 INFO  pooling:372 - HHH10001115: Connection pool size: 20 (min=1)
+2025-05-13 20:56:48 WARN  deprecation:153 - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-05-13 20:56:49 INFO  JtaPlatformInitiator:59 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-05-13 20:56:49 INFO  access:52 - HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@2095c331] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2025-05-13 20:56:49 INFO  CatchManyToOneDao:28 - HQL запрос выполнен за 182 мс
+2025-05-13 20:56:49 INFO  CatchManyToOneDao:42 - Native SQL запрос выполнен за 28 мс
+2025-05-13 20:58:08 INFO  LogHelper:31 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-05-13 20:58:08 INFO  Version:44 - HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-05-13 20:58:08 INFO  RegionFactoryInitiator:50 - HHH000026: Second-level cache disabled
+2025-05-13 20:58:09 WARN  pooling:81 - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-05-13 20:58:09 INFO  pooling:136 - HHH10001005: Loaded JDBC driver class: org.postgresql.Driver
+2025-05-13 20:58:09 INFO  pooling:158 - HHH10001012: Connecting with JDBC URL [jdbc:postgresql://localhost:5432/fish_match]
+2025-05-13 20:58:09 INFO  pooling:167 - HHH10001001: Connection properties: {password=****, user=postgres}
+2025-05-13 20:58:09 INFO  pooling:171 - HHH10001003: Autocommit mode: false
+2025-05-13 20:58:09 INFO  pooling:372 - HHH10001115: Connection pool size: 20 (min=1)
+2025-05-13 20:58:09 WARN  deprecation:153 - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-05-13 20:58:10 INFO  JtaPlatformInitiator:59 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-05-13 20:58:10 INFO  access:52 - HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@773c7147] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2025-05-13 20:58:10 INFO  CatchManyToOneDao:30 - HQL запрос выполнен за 185 мс
+2025-05-13 20:58:10 INFO  CatchManyToOneDao:44 - Native SQL запрос выполнен за 22 мс
+2025-05-13 20:58:10 INFO  CatchManyToOneDao:60 - Criteria API запрос выполнен за 14 мс
+2025-05-13 21:01:07 INFO  LogHelper:31 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-05-13 21:01:07 INFO  Version:44 - HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-05-13 21:01:07 INFO  RegionFactoryInitiator:50 - HHH000026: Second-level cache disabled
+2025-05-13 21:01:07 WARN  pooling:81 - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-05-13 21:01:07 INFO  pooling:136 - HHH10001005: Loaded JDBC driver class: org.postgresql.Driver
+2025-05-13 21:01:07 INFO  pooling:158 - HHH10001012: Connecting with JDBC URL [jdbc:postgresql://localhost:5432/fish_match]
+2025-05-13 21:01:07 INFO  pooling:167 - HHH10001001: Connection properties: {password=****, user=postgres}
+2025-05-13 21:01:07 INFO  pooling:171 - HHH10001003: Autocommit mode: false
+2025-05-13 21:01:07 INFO  pooling:372 - HHH10001115: Connection pool size: 20 (min=1)
+2025-05-13 21:01:07 WARN  deprecation:153 - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-05-13 21:01:08 INFO  JtaPlatformInitiator:59 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-05-13 21:01:08 INFO  access:52 - HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@fee7ca] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2025-05-13 21:01:09 INFO  UserOneToOneDao:25 - HQL запрос выполнен за 180 мс
+2025-05-13 21:01:09 INFO  UserOneToOneDao:39 - Native SQL запрос выполнен за 18 мс
+2025-05-13 21:01:09 INFO  UserOneToOneDao:55 - Criteria API запрос выполнен за 6 мс
+2025-05-14 12:18:04 INFO  LogHelper:31 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-05-14 12:18:04 INFO  Version:44 - HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-05-14 12:18:04 INFO  RegionFactoryInitiator:50 - HHH000026: Second-level cache disabled
+2025-05-14 12:18:05 WARN  pooling:81 - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-05-14 12:18:05 INFO  pooling:136 - HHH10001005: Loaded JDBC driver class: org.postgresql.Driver
+2025-05-14 12:18:05 INFO  pooling:158 - HHH10001012: Connecting with JDBC URL [jdbc:postgresql://localhost:5432/fish_match]
+2025-05-14 12:18:05 INFO  pooling:167 - HHH10001001: Connection properties: {password=****, user=postgres}
+2025-05-14 12:18:05 INFO  pooling:171 - HHH10001003: Autocommit mode: false
+2025-05-14 12:18:05 INFO  pooling:372 - HHH10001115: Connection pool size: 20 (min=1)
+2025-05-14 12:18:06 WARN  deprecation:153 - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-05-14 12:18:08 INFO  JtaPlatformInitiator:59 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-05-14 12:18:08 INFO  access:52 - HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@2210e466] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2025-05-14 12:18:09 INFO  UserManyToManyDao:32 - HQL запрос выполнен за 544 мс
+2025-05-14 12:18:09 INFO  UserManyToManyDao:46 - Native SQL запрос выполнен за 21 мс
+2025-05-14 12:18:09 INFO  UserManyToManyDao:63 - Criteria API запрос выполнен за 14 мс
+2025-05-14 12:18:16 INFO  LogHelper:31 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-05-14 12:18:16 INFO  Version:44 - HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-05-14 12:18:17 INFO  RegionFactoryInitiator:50 - HHH000026: Second-level cache disabled
+2025-05-14 12:18:18 WARN  pooling:81 - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-05-14 12:18:18 INFO  pooling:136 - HHH10001005: Loaded JDBC driver class: org.postgresql.Driver
+2025-05-14 12:18:18 INFO  pooling:158 - HHH10001012: Connecting with JDBC URL [jdbc:postgresql://localhost:5432/fish_match]
+2025-05-14 12:18:18 INFO  pooling:167 - HHH10001001: Connection properties: {password=****, user=postgres}
+2025-05-14 12:18:18 INFO  pooling:171 - HHH10001003: Autocommit mode: false
+2025-05-14 12:18:18 INFO  pooling:372 - HHH10001115: Connection pool size: 20 (min=1)
+2025-05-14 12:18:19 WARN  deprecation:153 - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-05-14 12:18:21 INFO  JtaPlatformInitiator:59 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-05-14 12:18:21 INFO  access:52 - HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@7f1ad846] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2025-05-14 12:18:22 INFO  UserManyToManyDao:32 - HQL запрос выполнен за 818 мс
+2025-05-14 12:18:23 INFO  UserManyToManyDao:46 - Native SQL запрос выполнен за 36 мс
+2025-05-14 12:18:23 INFO  UserManyToManyDao:63 - Criteria API запрос выполнен за 28 мс
+2025-05-26 14:12:28 INFO  LogHelper:31 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-05-26 14:12:28 INFO  Version:44 - HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-05-26 14:12:28 INFO  RegionFactoryInitiator:50 - HHH000026: Second-level cache disabled
+2025-05-26 14:12:29 WARN  pooling:81 - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-05-26 14:12:29 INFO  pooling:136 - HHH10001005: Loaded JDBC driver class: org.postgresql.Driver
+2025-05-26 14:12:29 INFO  pooling:158 - HHH10001012: Connecting with JDBC URL [jdbc:postgresql://localhost:5432/fish_match]
+2025-05-26 14:12:29 INFO  pooling:167 - HHH10001001: Connection properties: {password=****, user=postgres}
+2025-05-26 14:12:29 INFO  pooling:171 - HHH10001003: Autocommit mode: false
+2025-05-26 14:12:29 INFO  pooling:372 - HHH10001115: Connection pool size: 20 (min=1)
+2025-05-26 14:12:29 WARN  deprecation:153 - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-05-26 14:12:31 INFO  JtaPlatformInitiator:59 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-05-26 14:12:31 INFO  access:52 - HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@40ddf339] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2025-05-26 14:12:31 INFO  CatchManyToOneDao:32 - HQL запрос выполнен за 200 мс
+2025-05-26 14:12:31 INFO  CatchManyToOneDao:45 - Native SQL запрос выполнен за 31 мс
+2025-05-26 14:12:31 INFO  CatchManyToOneDao:61 - Criteria API запрос выполнен за 5 мс
+2025-05-26 14:55:03 INFO  Version:44 - HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-05-26 14:55:04 INFO  RegionFactoryInitiator:50 - HHH000026: Second-level cache disabled
+2025-05-26 14:55:04 WARN  ConnectionProviderInitiator:275 - HHH000022: c3p0 properties were encountered, but the c3p0 provider class was not found on the classpath; these properties are going to be ignored.
+2025-05-26 14:55:04 WARN  pooling:81 - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-05-26 14:55:04 INFO  pooling:136 - HHH10001005: Loaded JDBC driver class: org.postgresql.Driver
+2025-05-26 14:55:04 INFO  pooling:158 - HHH10001012: Connecting with JDBC URL [jdbc:postgresql://localhost:5432/fish_match]
+2025-05-26 14:55:04 INFO  pooling:167 - HHH10001001: Connection properties: {password=****, user=postgres}
+2025-05-26 14:55:04 INFO  pooling:171 - HHH10001003: Autocommit mode: false
+2025-05-26 14:55:04 INFO  pooling:372 - HHH10001115: Connection pool size: 20 (min=1)
+2025-05-26 14:55:04 WARN  deprecation:153 - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-05-26 14:55:05 INFO  access:52 - HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@526893f] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:22 - Создан CatchImageTablePerClassDao для улова с ID: 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:27 - Добавление изображений к улову 8db869f0-1317-4721-a1e9-d1cfd01a69cf: {photo1.jpg=Описание 1, photo2.jpg=Описание 2}
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:35 - Успешно добавлено 2 изображений к улову 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:47 - Получение изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:51 - Найдено 2 изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:47 - Получение изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:51 - Найдено 2 изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:86 - Удаление изображения photo1.jpg из улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:95 - Изображение photo1.jpg успешно удалено из улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:86 - Удаление изображения photo2.jpg из улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:95 - Изображение photo2.jpg успешно удалено из улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:22 - Создан CatchImageTablePerClassDao для улова с ID: 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:27 - Добавление изображений к улову 8db869f0-1317-4721-a1e9-d1cfd01a69cf: {delete_me.jpg=Удаляемое изображение, keep.jpg=Оставляемое изображение}
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:35 - Успешно добавлено 2 изображений к улову 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:86 - Удаление изображения delete_me.jpg из улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:95 - Изображение delete_me.jpg успешно удалено из улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:47 - Получение изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:51 - Найдено 1 изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:47 - Получение изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:51 - Найдено 1 изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:86 - Удаление изображения keep.jpg из улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:95 - Изображение keep.jpg успешно удалено из улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:22 - Создан CatchImageTablePerClassDao для улова с ID: 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:27 - Добавление изображений к улову 8db869f0-1317-4721-a1e9-d1cfd01a69cf: {banner.jpg=Баннер турнира}
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:35 - Успешно добавлено 1 изображений к улову 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:47 - Получение изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:51 - Найдено 1 изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:47 - Получение изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:51 - Найдено 1 изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:86 - Удаление изображения banner.jpg из улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:95 - Изображение banner.jpg успешно удалено из улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:22 - Создан CatchImageTablePerClassDao для улова с ID: 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:27 - Добавление изображений к улову 8db869f0-1317-4721-a1e9-d1cfd01a69cf: {old1.jpg=Старое описание 1, old2.jpg=Старое описание 2}
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:35 - Успешно добавлено 2 изображений к улову 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:65 - Обновление изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:74 - Изображения для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf успешно обновлены
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:47 - Получение изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:51 - Найдено 2 изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:47 - Получение изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:51 - Найдено 2 изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:86 - Удаление изображения new1.jpg из улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:95 - Изображение new1.jpg успешно удалено из улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:86 - Удаление изображения new2.jpg из улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:95 - Изображение new2.jpg успешно удалено из улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:22 - Создан CatchImageTablePerClassDao для улова с ID: 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:110 - Получение всех изображений улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:47 - Получение изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:51 - Найдено 2 изображений для улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:86 - Удаление изображения img2.jpg из улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:95 - Изображение img2.jpg успешно удалено из улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:86 - Удаление изображения img1.jpg из улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  CatchImageTablePerClassDao:95 - Изображение img1.jpg успешно удалено из улова 8db869f0-1317-4721-a1e9-d1cfd01a69cf
+2025-05-26 14:55:05 INFO  pooling:607 - HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/fish_match]
+2025-05-26 16:01:36 INFO  Version:44 - HHH000412: Hibernate ORM core version 6.5.2.Final
+2025-05-26 16:01:36 INFO  RegionFactoryInitiator:50 - HHH000026: Second-level cache disabled
+2025-05-26 16:01:36 WARN  ConnectionProviderInitiator:275 - HHH000022: c3p0 properties were encountered, but the c3p0 provider class was not found on the classpath; these properties are going to be ignored.
+2025-05-26 16:01:36 WARN  pooling:81 - HHH10001002: Using built-in connection pool (not intended for production use)
+2025-05-26 16:01:36 INFO  pooling:136 - HHH10001005: Loaded JDBC driver class: org.postgresql.Driver
+2025-05-26 16:01:36 INFO  pooling:158 - HHH10001012: Connecting with JDBC URL [jdbc:postgresql://localhost:5432/fish_match]
+2025-05-26 16:01:36 INFO  pooling:167 - HHH10001001: Connection properties: {password=****, user=postgres}
+2025-05-26 16:01:36 INFO  pooling:171 - HHH10001003: Autocommit mode: false
+2025-05-26 16:01:36 INFO  pooling:372 - HHH10001115: Connection pool size: 20 (min=1)
+2025-05-26 16:01:36 WARN  deprecation:153 - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-05-26 16:01:38 INFO  access:52 - HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@71316cd7] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:22 - Создан CatchImageTablePerClassDao для улова с ID: f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:27 - Добавление изображений к улову f8c0b381-7c34-462b-a5a7-0de5e1e25850: {photo2.jpg=Описание 2, photo1.jpg=Описание 1}
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:35 - Успешно добавлено 2 изображений к улову f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:47 - Получение изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:51 - Найдено 2 изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:47 - Получение изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:51 - Найдено 2 изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:86 - Удаление изображения photo1.jpg из улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:95 - Изображение photo1.jpg успешно удалено из улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:86 - Удаление изображения photo2.jpg из улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:95 - Изображение photo2.jpg успешно удалено из улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:22 - Создан CatchImageTablePerClassDao для улова с ID: f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:27 - Добавление изображений к улову f8c0b381-7c34-462b-a5a7-0de5e1e25850: {delete_me.jpg=Удаляемое изображение, keep.jpg=Оставляемое изображение}
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:35 - Успешно добавлено 2 изображений к улову f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:86 - Удаление изображения delete_me.jpg из улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:95 - Изображение delete_me.jpg успешно удалено из улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:47 - Получение изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:51 - Найдено 1 изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:47 - Получение изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:51 - Найдено 1 изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:86 - Удаление изображения keep.jpg из улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:95 - Изображение keep.jpg успешно удалено из улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:22 - Создан CatchImageTablePerClassDao для улова с ID: f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:27 - Добавление изображений к улову f8c0b381-7c34-462b-a5a7-0de5e1e25850: {banner.jpg=Баннер турнира}
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:35 - Успешно добавлено 1 изображений к улову f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:47 - Получение изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:51 - Найдено 1 изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:47 - Получение изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:51 - Найдено 1 изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:86 - Удаление изображения banner.jpg из улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:95 - Изображение banner.jpg успешно удалено из улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:22 - Создан CatchImageTablePerClassDao для улова с ID: f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:27 - Добавление изображений к улову f8c0b381-7c34-462b-a5a7-0de5e1e25850: {old1.jpg=Старое описание 1, old2.jpg=Старое описание 2}
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:35 - Успешно добавлено 2 изображений к улову f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:65 - Обновление изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:74 - Изображения для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850 успешно обновлены
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:47 - Получение изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:51 - Найдено 2 изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:47 - Получение изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:51 - Найдено 2 изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:86 - Удаление изображения new1.jpg из улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:95 - Изображение new1.jpg успешно удалено из улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:86 - Удаление изображения new2.jpg из улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:95 - Изображение new2.jpg успешно удалено из улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:22 - Создан CatchImageTablePerClassDao для улова с ID: f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:110 - Получение всех изображений улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:47 - Получение изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:51 - Найдено 2 изображений для улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:86 - Удаление изображения img2.jpg из улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:95 - Изображение img2.jpg успешно удалено из улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:86 - Удаление изображения img1.jpg из улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  CatchImageTablePerClassDao:95 - Изображение img1.jpg успешно удалено из улова f8c0b381-7c34-462b-a5a7-0de5e1e25850
+2025-05-26 16:01:38 INFO  pooling:607 - HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/fish_match]
